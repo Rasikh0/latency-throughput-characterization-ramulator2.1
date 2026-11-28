@@ -1,0 +1,462 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.0, pytest-9.1.1, pluggy-1.6.0 -- /Library/Frameworks/Python.framework/Versions/3.13/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/fakhriarasikh/ramulator2
+configfile: pyproject.toml
+collecting ... collected 11 items
+
+tests/latency_throughput/test_full.py::test_latency_throughput_full[DDR3]   [DDR3] 10/180 completed
+  [DDR3] 20/180 completed
+  [DDR3] 30/180 completed
+  [DDR3] 40/180 completed
+  [DDR3] 50/180 completed
+  [DDR3] 60/180 completed
+  [DDR3] 70/180 completed
+  [DDR3] 80/180 completed
+  [DDR3] 90/180 completed
+  [DDR3] 100/180 completed
+  [DDR3] 110/180 completed
+  [DDR3] 120/180 completed
+  [DDR3] 130/180 completed
+  [DDR3] 140/180 completed
+  [DDR3] 150/180 completed
+  [DDR3] 160/180 completed
+  [DDR3] 170/180 completed
+  [DDR3] 180/180 completed
+  [DDR3] All 180 runs done in 52.8s
+
+============================================================
+  DDR3 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (9+9+9) * 1.250 ns = 33.8 ns
+    Measured = 41.3 ns
+    Deviation = +22.5%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 12.8 GB/s
+    Achievable w/refresh = 12.5 GB/s
+    Measured             = 12.5 GB/s
+    Deviation            = +0.0%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 12.8 GB/s
+    Achievable w/refresh = 12.5 GB/s
+    Measured max         = 12.4 GB/s
+    Deviation            = -0.7%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/DDR3_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[DDR4]   [DDR4] 10/168 completed
+  [DDR4] 20/168 completed
+  [DDR4] 30/168 completed
+  [DDR4] 40/168 completed
+  [DDR4] 50/168 completed
+  [DDR4] 60/168 completed
+  [DDR4] 70/168 completed
+  [DDR4] 80/168 completed
+  [DDR4] 90/168 completed
+  [DDR4] 100/168 completed
+  [DDR4] 110/168 completed
+  [DDR4] 120/168 completed
+  [DDR4] 130/168 completed
+  [DDR4] 140/168 completed
+  [DDR4] 150/168 completed
+  [DDR4] 160/168 completed
+  [DDR4] 168/168 completed
+  [DDR4] All 168 runs done in 59.0s
+
+============================================================
+  DDR4 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (16+16+16) * 0.833 ns = 40.0 ns
+    Measured = 45.2 ns
+    Deviation = +13.1%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 19.2 GB/s
+    Achievable w/refresh = 18.3 GB/s
+    Measured             = 18.3 GB/s
+    Deviation            = +0.1%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 19.2 GB/s
+    Achievable w/refresh = 18.3 GB/s
+    Measured max         = 18.3 GB/s
+    Deviation            = +0.0%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/DDR4_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[DDR5]   [DDR5] 10/156 completed
+  [DDR5] 20/156 completed
+  [DDR5] 30/156 completed
+  [DDR5] 40/156 completed
+  [DDR5] 50/156 completed
+  [DDR5] 60/156 completed
+  [DDR5] 70/156 completed
+  [DDR5] 80/156 completed
+  [DDR5] 90/156 completed
+  [DDR5] 100/156 completed
+  [DDR5] 110/156 completed
+  [DDR5] 120/156 completed
+  [DDR5] 130/156 completed
+  [DDR5] 140/156 completed
+  [DDR5] 150/156 completed
+  [DDR5] 156/156 completed
+  [DDR5] All 156 runs done in 98.3s
+
+============================================================
+  DDR5 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (34+34+34) * 0.416 ns = 42.4 ns
+    Measured = 44.8 ns
+    Deviation = +5.7%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 19.2 GB/s
+    Achievable w/refresh = 17.6 GB/s
+    Measured             = 17.6 GB/s
+    Deviation            = +0.2%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 19.2 GB/s
+    Achievable w/refresh = 17.6 GB/s
+    Measured max         = 17.6 GB/s
+    Deviation            = +0.1%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/DDR5_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[GDDR6]   [GDDR6] 10/138 completed
+  [GDDR6] 20/138 completed
+  [GDDR6] 30/138 completed
+  [GDDR6] 40/138 completed
+  [GDDR6] 50/138 completed
+  [GDDR6] 60/138 completed
+  [GDDR6] 70/138 completed
+  [GDDR6] 80/138 completed
+  [GDDR6] 90/138 completed
+  [GDDR6] 100/138 completed
+  [GDDR6] 110/138 completed
+  [GDDR6] 120/138 completed
+  [GDDR6] 130/138 completed
+  [GDDR6] 138/138 completed
+  [GDDR6] All 138 runs done in 125.2s
+
+============================================================
+  GDDR6 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (30+30+24) * 0.572 ns = 48.0 ns
+    Measured = 47.6 ns
+    Deviation = -1.0%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 28.0 GB/s
+    Achievable w/refresh = 25.7 GB/s
+    Measured             = 25.3 GB/s
+    Deviation            = -1.5%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 28.0 GB/s
+    Achievable w/refresh = 25.7 GB/s
+    Measured max         = 25.1 GB/s
+    Deviation            = -2.4%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/GDDR6_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[GDDR7]   [GDDR7] 10/186 completed
+  [GDDR7] 20/186 completed
+  [GDDR7] 30/186 completed
+  [GDDR7] 40/186 completed
+  [GDDR7] 50/186 completed
+  [GDDR7] 60/186 completed
+  [GDDR7] 70/186 completed
+  [GDDR7] 80/186 completed
+  [GDDR7] 90/186 completed
+  [GDDR7] 100/186 completed
+  [GDDR7] 110/186 completed
+  [GDDR7] 120/186 completed
+  [GDDR7] 130/186 completed
+  [GDDR7] 140/186 completed
+  [GDDR7] 150/186 completed
+  [GDDR7] 160/186 completed
+  [GDDR7] 170/186 completed
+  [GDDR7] 180/186 completed
+  [GDDR7] 186/186 completed
+  [GDDR7] All 186 runs done in 414.4s
+
+============================================================
+  GDDR7 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (30+30+24) * 0.571 ns = 48.0 ns
+    Measured = 49.2 ns
+    Deviation = +2.6%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 28.0 GB/s
+    Achievable w/refresh = 24.8 GB/s
+    Measured             = 24.8 GB/s
+    Deviation            = -0.1%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 28.0 GB/s
+    Achievable w/refresh = 24.8 GB/s
+    Measured max         = 24.6 GB/s
+    Deviation            = -0.6%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/GDDR7_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[HBM1]   [HBM1] 10/168 completed
+  [HBM1] 20/168 completed
+  [HBM1] 30/168 completed
+  [HBM1] 40/168 completed
+  [HBM1] 50/168 completed
+  [HBM1] 60/168 completed
+  [HBM1] 70/168 completed
+  [HBM1] 80/168 completed
+  [HBM1] 90/168 completed
+  [HBM1] 100/168 completed
+  [HBM1] 110/168 completed
+  [HBM1] 120/168 completed
+  [HBM1] 130/168 completed
+  [HBM1] 140/168 completed
+  [HBM1] 150/168 completed
+  [HBM1] 160/168 completed
+  [HBM1] 168/168 completed
+  [HBM1] All 168 runs done in 186.5s
+
+============================================================
+  HBM1 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (14+14+14) * 1.000 ns = 42.0 ns
+    Measured = 45.4 ns
+    Deviation = +8.1%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 32.0 GB/s
+    Achievable w/refresh = 30.4 GB/s
+    Measured             = 30.4 GB/s
+    Deviation            = -0.2%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 32.0 GB/s
+    Achievable w/refresh = 30.4 GB/s
+    Measured max         = 30.3 GB/s
+    Deviation            = -0.4%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/HBM1_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[HBM2]   [HBM2] 10/168 completed
+  [HBM2] 20/168 completed
+  [HBM2] 30/168 completed
+  [HBM2] 40/168 completed
+  [HBM2] 50/168 completed
+  [HBM2] 60/168 completed
+  [HBM2] 70/168 completed
+  [HBM2] 80/168 completed
+  [HBM2] 90/168 completed
+  [HBM2] 100/168 completed
+  [HBM2] 110/168 completed
+  [HBM2] 120/168 completed
+  [HBM2] 130/168 completed
+  [HBM2] 140/168 completed
+  [HBM2] 150/168 completed
+  [HBM2] 160/168 completed
+  [HBM2] 168/168 completed
+  [HBM2] All 168 runs done in 168.7s
+
+============================================================
+  HBM2 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (14+14+14) * 1.000 ns = 42.0 ns
+    Measured = 43.9 ns
+    Deviation = +4.4%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 32.0 GB/s
+    Achievable w/refresh = 29.6 GB/s
+    Measured             = 29.4 GB/s
+    Deviation            = -0.6%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 32.0 GB/s
+    Achievable w/refresh = 29.6 GB/s
+    Measured max         = 29.4 GB/s
+    Deviation            = -0.7%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/HBM2_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[HBM3] ============================= test session starts ==============================
+platform darwin -- Python 3.13.0, pytest-9.1.1, pluggy-1.6.0 -- /Library/Frameworks/Python.framework/Versions/3.13/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/fakhriarasikh/ramulator2
+configfile: pyproject.toml
+collecting ... collected 11 items / 7 deselected / 4 selected
+
+tests/latency_throughput/test_full.py::test_latency_throughput_full[HBM3]   [HBM3] 10/174 completed
+  [HBM3] 20/174 completed
+  [HBM3] 30/174 completed
+  [HBM3] 40/174 completed
+  [HBM3] 50/174 completed
+  [HBM3] 60/174 completed
+  [HBM3] 70/174 completed
+  [HBM3] 80/174 completed
+  [HBM3] 90/174 completed
+  [HBM3] 100/174 completed
+  [HBM3] 110/174 completed
+  [HBM3] 120/174 completed
+  [HBM3] 130/174 completed
+  [HBM3] 140/174 completed
+  [HBM3] 150/174 completed
+  [HBM3] 160/174 completed
+  [HBM3] 170/174 completed
+  [HBM3] 174/174 completed
+  [HBM3] All 174 runs done in 938.5s
+
+============================================================
+  HBM3 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (26+31+20) * 0.625 ns = 48.1 ns
+    Measured = 45.8 ns
+    Deviation = -4.8%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 51.2 GB/s
+    Achievable w/refresh = 46.1 GB/s
+    Measured             = 45.6 GB/s
+    Deviation            = -1.1%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 51.2 GB/s
+    Achievable w/refresh = 46.1 GB/s
+    Measured max         = 45.5 GB/s
+    Deviation            = -1.2%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/HBM3_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[HBM4]   [HBM4] 10/174 completed
+  [HBM4] 20/174 completed
+  [HBM4] 30/174 completed
+  [HBM4] 40/174 completed
+  [HBM4] 50/174 completed
+  [HBM4] 60/174 completed
+  [HBM4] 70/174 completed
+  [HBM4] 80/174 completed
+  [HBM4] 90/174 completed
+  [HBM4] 100/174 completed
+  [HBM4] 110/174 completed
+  [HBM4] 120/174 completed
+  [HBM4] 130/174 completed
+  [HBM4] 140/174 completed
+  [HBM4] 150/174 completed
+  [HBM4] 160/174 completed
+  [HBM4] 170/174 completed
+  [HBM4] 174/174 completed
+  [HBM4] All 174 runs done in 694.5s
+
+============================================================
+  HBM4 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (33+39+20) * 0.500 ns = 46.0 ns
+    Measured = 44.3 ns
+    Deviation = -3.7%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 64.0 GB/s
+    Achievable w/refresh = 55.9 GB/s
+    Measured             = 54.3 GB/s
+    Deviation            = -3.0%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 64.0 GB/s
+    Achievable w/refresh = 55.9 GB/s
+    Measured max         = 54.2 GB/s
+    Deviation            = -3.1%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/HBM4_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[LPDDR5]   [LPDDR5] 10/132 completed
+  [LPDDR5] 20/132 completed
+  [LPDDR5] 30/132 completed
+  [LPDDR5] 40/132 completed
+  [LPDDR5] 50/132 completed
+  [LPDDR5] 60/132 completed
+  [LPDDR5] 70/132 completed
+  [LPDDR5] 80/132 completed
+  [LPDDR5] 90/132 completed
+  [LPDDR5] 100/132 completed
+  [LPDDR5] 110/132 completed
+  [LPDDR5] 120/132 completed
+  [LPDDR5] 130/132 completed
+  [LPDDR5] 132/132 completed
+  [LPDDR5] All 132 runs done in 68.7s
+
+============================================================
+  LPDDR5 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (15+15+17) * 1.250 ns = 58.8 ns
+    Measured = 62.0 ns
+    Deviation = +5.5%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 12.8 GB/s
+    Achievable w/refresh = 12.0 GB/s
+    Measured             = 11.9 GB/s
+    Deviation            = -0.5%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 12.8 GB/s
+    Achievable w/refresh = 12.0 GB/s
+    Measured max         = 11.9 GB/s
+    Deviation            = -0.9%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/LPDDR5_lat_tp.png
+PASSED
+tests/latency_throughput/test_full.py::test_latency_throughput_full[LPDDR6]   [LPDDR6] 10/132 completed
+  [LPDDR6] 20/132 completed
+  [LPDDR6] 30/132 completed
+  [LPDDR6] 40/132 completed
+  [LPDDR6] 50/132 completed
+  [LPDDR6] 60/132 completed
+  [LPDDR6] 70/132 completed
+  [LPDDR6] 80/132 completed
+  [LPDDR6] 90/132 completed
+  [LPDDR6] 100/132 completed
+  [LPDDR6] 110/132 completed
+  [LPDDR6] 120/132 completed
+  [LPDDR6] 130/132 completed
+  [LPDDR6] 132/132 completed
+  [LPDDR6] All 132 runs done in 315.4s
+
+============================================================
+  LPDDR6 Full Latency-Throughput Results
+============================================================
+  Unloaded Latency:
+    Expected (nRP+nRCD+nCL)*tCK = (107+48+56) * 0.375 ns = 79.1 ns
+    Measured = 79.2 ns
+    Deviation = +0.1%
+
+  Streaming-Only Throughput (with refresh):
+    Theoretical peak     = 14.2 GB/s
+    Achievable w/refresh = 12.6 GB/s
+    Measured             = 12.6 GB/s
+    Deviation            = -0.4%
+
+  Mixed Workload Throughput (random probes, with refresh):
+    Theoretical peak     = 14.2 GB/s
+    Achievable w/refresh = 12.6 GB/s
+    Measured max         = 12.5 GB/s
+    Deviation            = -0.7%
+============================================================
+  Plot saved: tests/latency_throughput/plots/full/LPDDR6_lat_tp.png
+PASSED
+
+================= 4 passed, 7 deselected in 2091.40s (0:34:51) =================
