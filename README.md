@@ -1,4 +1,4 @@
-# Part 2: Memory-System Characterization with Ramulator 2.1
+# Memory-System Characterization with Ramulator 2.1
 
 ## Software
 
