@@ -1,1 +1,0 @@
-# latency-throughput-characterization-ramulator2.1
